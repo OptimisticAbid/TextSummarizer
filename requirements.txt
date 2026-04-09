@@ -1,0 +1,8 @@
+streamlit>=1.34.0
+google-generativeai>=0.7.0
+python-dotenv>=1.0.0
+# PDF extraction — install whichever is available for your Python version:
+# PyPDF2>=3.0.0      (Python <=3.12)
+# pypdf>=4.0.0       (Python >=3.12)
+# PyMuPDF>=1.24.0    (fitz — any version)
+# The app will auto-detect whichever is installed.
